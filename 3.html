@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Syllabus Master Pro</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f8fafc;
+            --text-dim: #94a3b8;
+            --accent-ap: #38bdf8;   /* Anatomy - Light Blue */
+            --accent-ph: #a855f7;   /* Pharmaceutics - Purple */
+            --accent-ev: #10b981;   /* Environment - Green */
+            --accent-lab: #f59e0b;  /* Lab - Amber */
+            --border-color: #334155;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            padding: 40px 20px;
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 40px;
+            background: linear-gradient(to right, #5dd110, #818cf8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* Subject Card (Boxy Structure) */
+        .subject-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            margin-bottom: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+            transition: transform 0.2s ease, border-color 0.2s ease;
+        }
+
+        .subject-card:hover {
+            border-color: #475569;
+        }
+
+        /* Summary styling */
+        summary {
+            list-style: none;
+            outline: none;
+        }
+        summary::-webkit-details-marker { display: none; }
+
+        .subject-header {
+            padding: 24px;
+            font-size: 1.25rem;
+            font-weight: 700;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(255,255,255, 0.02);
+        }
+
+        /* Color Accents per Subject */
+        .ap-subject { border-left: 6px solid var(--accent-ap); }
+        .ph-subject { border-left: 6px solid var(--accent-ph); }
+        .ev-subject { border-left: 6px solid var(--accent-ev); }
+        .lab-subject { border-left: 6px solid var(--accent-lab); }
+
+        .subject-header::after {
+            content: '+';
+            font-size: 1.5rem;
+            color: var(--text-dim);
+            transition: transform 0.3s ease;
+        }
+
+        details[open] .subject-header::after {
+            transform: rotate(45deg);
+        }
+
+        /* Chapter Boxy Structure */
+        .chapter-list {
+            padding: 0 20px 20px 20px;
+        }
+
+        .chapter-box {
+            background: #0f172a;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            margin-top: 12px;
+            overflow: hidden;
+        }
+
+        .chapter-summary {
+            padding: 15px;
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .chapter-summary:hover {
+            background: #1e293b;
+        }
+
+        /* Custom Checkbox Styling */
+        .checkbox-container {
+            position: relative;
+            margin-right: 15px;
+            display: flex;
+            align-items: center;
+        }
+
+        .tracker-checkbox {
+            appearance: none;
+            width: 24px;
+            height: 24px;
+            border: 2px solid var(--text-dim);
+            border-radius: 6px;
+            cursor: pointer;
+            position: relative;
+            transition: all 0.2s ease;
+            background: transparent;
+        }
+
+        .tracker-checkbox:checked {
+            background: #10b981;
+            border-color: #10b981;
+        }
+
+        .tracker-checkbox:checked::after {
+            content: '✓';
+            position: absolute;
+            color: white;
+            font-size: 16px;
+            left: 4px;
+            top: -2px;
+        }
+
+        .chapter-name {
+            font-weight: 600;
+            font-size: 1rem;
+            color: var(--text-main);
+        }
+
+        .tracker-checkbox:checked + .chapter-name {
+            text-decoration: line-through;
+            color: var(--text-dim);
+        }
+
+        /* Chapter Content */
+        .chapter-content {
+            padding: 20px;
+            background: #1e293b;
+            border-top: 1px solid var(--border-color);
+            font-size: 0.95rem;
+            color: var(--text-dim);
+        }
+
+        .content-card {
+            background: #0f172a;
+            padding: 15px;
+            border-radius: 6px;
+            border-left: 4px solid #475569;
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Semester 3 syllabus</h1>
+
+    <details class="subject-card ap-subject">
+        <summary class="subject-header">Pharmaceutical Organic Chemistry-II</summary>
+        <div class="chapter-list">
+            
+            <details class="chapter-box">
+                <summary class="chapter-summary">
+                    <div class="checkbox-container">
+                        <input type="checkbox" id="ap-c1" class="tracker-checkbox">
+                    </div>
+                    <span class="chapter-name">Unit 1: Benzene and Derivatives</span>
+                </summary>
+                <div class="chapter-content">
+                    <div class="content-card">
+                        • Definition of Anatomy & Physiology<br>
+                        • Levels of Structural Organization<br>
+                        • Basic Life Processes
+                    </div>
+                </div>
+            </details>
+
+            
+            <details class="chapter-box">
+                <summary class="chapter-summary">
+                    <div class="checkbox-container">
+                        <input type="checkbox" id="ap-c2" class="tracker-checkbox">
+                    </div>
+                    <span class="chapter-name"> Unit 2: Phenols and Aromatic amines</span>
+                </summary>
+                <div class="chapter-content">
+                    <div class="content-card">
+                        • Parts of a Cell<br>
+                        • Plasma Membrane Transport<br>
+                        • Cell Division (Mitosis & Meiosis)
+                    </div>
+                </div>
+            </details>
+            <details class="chapter-box">
+                <summary class="chapter-summary">
+                    <div class="checkbox-container">
+                        <input type="checkbox" id="ap-c3" class="tracker-checkbox">
+                    </div>
+                    <span class="chapter-name"> Unit 3: Fats and Oils</span>
+                </summary>
+                <div class="chapter-content">
+                    <div class="content-card">
+                        • Parts of a Cell<br>
+                        • Plasma Membrane Transport<br>
+                        • Cell Division (Mitosis & Meiosis)
+                    </div>
+                </div>
+            </details>
+            <details class="chapter-box">
+                <summary class="chapter-summary">
+                    <div class="checkbox-container">
+                        <input type="checkbox" id="ap-c4" class="tracker-checkbox">
+                    </div>
+                    <span class="chapter-name"> Unit 4: Polynuclear hydrocarbons</span>
+                </summary>
+                <div class="chapter-content">
+                    <div class="content-card">
+                        • Parts of a Cell<br>
+                        • Plasma Membrane Transport<br>
+                        • Cell Division (Mitosis & Meiosis)
+                    </div>
+                </div>
+            </details>
+            <details class="chapter-box">
+                <summary class="chapter-summary">
+                    <div class="checkbox-container">
+                        <input type="checkbox" id="ap-c5" class="tracker-checkbox">
+                    </div>
+                    <span class="chapter-name"> Unit 5: Cyclo alkanes</span>
+                </summary>
+                <div class="chapter-content">
+                    <div class="content-card">
+                        • Parts of a Cell<br>
+                        • Plasma Membrane Transport<br>
+                        • Cell Division (Mitosis & Meiosis)
+                    </div>
+                </div>
+            </details>
+
+        </div>
+    </details>
+
+    <details class="subject-card ph-subject">
+        <summary class="subject-header">Physical Pharmaceutics</summary>
+        <div class="chapter-list">
+            <details class="chapter-box">
+                <summary class="chapter-summary">
+                    <div class="checkbox-container">
+                        <input type="checkbox" id="ph-c1" class="tracker-checkbox">
+                    </div>
+                    <span class="chapter-name">Unit 1:Solubility of drug  </span>
+                </summary>
+                <div class="chapter-content">
+                    <div class="content-card">
+                        • Development of Pharmacy profession<br>
+                        • Pharmacopoeia introduction (IP, BP, USP)
+                    </div>
+                </div>
+            </details>
+            <details class="chapter-box">
+                <summary class="chapter-summary">
+                    <div class="checkbox-container">
+                        <input type="checkbox" id="ph-c2" class="tracker-checkbox">
+                    </div>
+                    <span class="chapter-name">Unit 2:States of Matter and properties of matter And Physicochemical properties of drug molecules  </span>
+                </summary>
+                <div class="chapter-content">
+                    <div class="content-card">
+                        • Development of Pharmacy profession<br>
+                        • Pharmacopoeia introduction (IP, BP, USP)
+                    </div>
+                </div>
+            </details>
+            <details class="chapter-box">
+                <summary class="chapter-summary">
+                    <div class="checkbox-container">
+                        <input type="checkbox" id="ph-c3" class="tracker-checkbox">
+                    </div>
+                    <span class="chapter-name">Unit 3:Micromeretics  </span>
+                </summary>
+                <div class="chapter-content">
+                    <div class="content-card">
+                        • Development of Pharmacy profession<br>
+                        • Pharmacopoeia introduction (IP, BP, USP)
+                    </div>
+                </div>
+            </details>
+            <details class="chapter-box">
+                <summary class="chapter-summary">
+                    <div class="checkbox-container">
+                        <input type="checkbox" id="ph-c4" class="tracker-checkbox">
+                    </div>
+                    <span class="chapter-name">Unit 4: Complexation and protein binding </span>
+                </summary>
+                <div class="chapter-content">
+                    <div class="content-card">
+                        • Development of Pharmacy profession<br>
+                        • Pharmacopoeia introduction (IP, BP, USP)
+                    </div>
+                </div>
+            </details>
+            <details class="chapter-box">
+                <summary class="chapter-summary">
+                    <div class="checkbox-container">
+                        <input type="checkbox" id="ph-c5" class="tracker-checkbox">
+                    </div>
+                    <span class="chapter-name">Unit 5:pH, buffers and Isotonic solutions </span>
+                </summary>
+                <div class="chapter-content">
+                    <div class="content-card">
+                        • Development of Pharmacy profession<br>
+                        • Pharmacopoeia introduction (IP, BP, USP)
+                    </div>
+                </div>
+            </details>
+        </div>
+    </details>
+
+    <details class="subject-card ph-subject">
+        <summary class="subject-header">Pharmaceutical Microbiology</summary>
+        <div class="chapter-list">
+            <details class="chapter-box">
+                <summary class="chapter-summary">
+                    <div class="checkbox-container">
+                        <input type="checkbox" id="pm-c1" class="tracker-checkbox">
+                    </div>
+                    <span class="chapter-name">Unit 1:Introduction, history      </span>       
+                </summary>
+                <div class="chapter-content">
+                    <div class="content-card">
+                        • Development of Pharmacy profession<br>
+                        • Pharmacopoeia introduction (IP, BP, USP)
+                    </div>
+                </div>
+            </details>
+            <details class="chapter-box">
+                <summary class="chapter-summary">
+                    <div class="checkbox-container">
+                        <input type="checkbox" id="pm-c2" class="tracker-checkbox">
+                    </div>
+                    <span class="chapter-name">Unit 2:Identification , Principle   </span>          
+                </summary>
+                <div class="chapter-content">
+                    <div class="content-card">
+                        • Development of Pharmacy profession<br>
+                        • Pharmacopoeia introduction (IP, BP, USP)
+                    </div>
+                </div>
+            </details>
+            <details class="chapter-box">
+                <summary class="chapter-summary">
+                    <div class="checkbox-container">
+                        <input type="checkbox" id="pm-c3" class="tracker-checkbox">
+                    </div>
+                    <span class="chapter-name">Unit 3:Study ,Classification     </span>      
+                </summary>
+                <div class="chapter-content">
+                    <div class="content-card">
+                        • Development of Pharmacy profession<br>
+                        • Pharmacopoeia introduction (IP, BP, USP)
+                    </div>
+                </div>
+            </details>
+            <details class="chapter-box">
+                <summary class="chapter-summary">
+                    <div class="checkbox-container">
+                        <input type="checkbox" id="pm-c4" class="tracker-checkbox">
+                    </div>
+                    <span class="chapter-name">Unit 4:Designing of aseptic area     </span>        
+                </summary>
+                <div class="chapter-content">
+                    <div class="content-card">
+                        • Development of Pharmacy profession<br>
+                        • Pharmacopoeia introduction (IP, BP, USP)
+                    </div>
+                </div>
+            </details>
+            <details class="chapter-box">
+                <summary class="chapter-summary">
+                    <div class="checkbox-container">
+                        <input type="checkbox" id="pm-c5" class="tracker-checkbox">
+                    </div>
+                    <span class="chapter-name">Unit 5:Types of spoilage </span>
+                </summary>
+                <div class="chapter-content">
+                    <div class="content-card">
+                        • Development of Pharmacy profession<br>
+                        • Pharmacopoeia introduction (IP, BP, USP)
+                    </div>
+                </div>
+            </details>
+        </div>
+    </details>
+
+    
+    
+    <details class="subject-card lab-subject">
+        <summary class="subject-header">Pharmaceutical Engineering </summary>
+        <div class="chapter-list">
+            
+            <details class="chapter-box">
+                <summary class="chapter-summary">
+                    <div class="checkbox-container">
+                        <input type="checkbox" id="lb-c1" class="tracker-checkbox">
+                    </div>
+                    <span class="chapter-name">Unit 1:Flow of fluids,Size Reduction,Size Separation,Mixing </span>
+                </summary>
+                <div class="chapter-content">
+                    <div class="content-card">
+                        • Study of compound microscope<br>
+                        • Preparation of slides
+                    </div>
+                </div>
+            </details>
+            <details class="chapter-box">
+                <summary class="chapter-summary">
+                    <div class="checkbox-container">
+                        <input type="checkbox" id="lb-c2" class="tracker-checkbox">
+                    </div>
+                    <span class="chapter-name">Unit 2:Crystallization,Evaporation,Heat Transfer </span>
+                </summary>
+                <div class="chapter-content">
+                    <div class="content-card">
+                        • Study of compound microscope<br>
+                        • Preparation of slides
+                    </div>
+                </div>
+            </details>
+            <details class="chapter-box">
+                <summary class="chapter-summary">
+                    <div class="checkbox-container">
+                        <input type="checkbox" id="lb-c3" class="tracker-checkbox">
+                    </div>
+                    <span class="chapter-name">Unit 3:Drying,Distillation </span>
+                </summary>
+                <div class="chapter-content">
+                    <div class="content-card">
+                        • Study of compound microscope<br>
+                        • Preparation of slides
+                    </div>
+                </div>
+            </details>
+            <details class="chapter-box">
+                <summary class="chapter-summary">
+                    <div class="checkbox-container">
+                        <input type="checkbox" id="lb-c4" class="tracker-checkbox">
+                    </div>
+                    <span class="chapter-name">Unit 4:Filtration,Filtration </span>
+                </summary>
+                <div class="chapter-content">
+                    <div class="content-card">
+                        • Study of compound microscope<br>
+                        • Preparation of slides
+                    </div>
+                </div>
+            </details>
+            <details class="chapter-box">
+                <summary class="chapter-summary">
+                    <div class="checkbox-container">
+                        <input type="checkbox" id="lb-c5" class="tracker-checkbox">
+                    </div>
+                    <span class="chapter-name">Unit 5:Others </span>
+                </summary>
+                <div class="chapter-content">
+                    <div class="content-card">
+                        • Study of compound microscope<br>
+                        • Preparation of slides
+                    </div>
+                </div>
+            </details>
+        </div>
+    </details>
+
+</div>
+
+<script>
+    const checkboxes = document.querySelectorAll('.tracker-checkbox');
+
+    // Prevent chapter expansion when clicking checkbox
+    checkboxes.forEach(box => {
+        box.addEventListener('click', (e) => e.stopPropagation());
+    });
+
+    // Load saved data
+    window.addEventListener('load', () => {
+        checkboxes.forEach(cb => {
+            const isChecked = localStorage.getItem(cb.id) === 'true';
+            cb.checked = isChecked;
+        });
+    });
+
+    // Save data on change
+    checkboxes.forEach(cb => {
+        cb.addEventListener('change', () => {
+            localStorage.setItem(cb.id, cb.checked);
+        });
+    });
+</script>
+
+</body>
+</html>

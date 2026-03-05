@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Syllabus Tracker</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #1e2022;
+            color: #ffffff;
+            padding: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        /* Styling the Subject Level */
+        .subject {
+            background-color: #2b3035;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+        }
+
+        .subject-title {
+            padding: 20px;
+            font-size: 1.3em;
+            font-weight: bold;
+            cursor: pointer;
+            background-color: #373c42;
+            border-radius: 8px;
+            list-style: none; /* Removes default arrow in some browsers */
+            transition: background-color 0.2s;
+        }
+
+        .subject-title:hover {
+            background-color: #4a5056;
+        }
+        
+        /* Custom arrow for Subject */
+        .subject-title::before {
+            content: '▶';
+            display: inline-block;
+            margin-right: 15px;
+            font-size: 0.8em;
+            transition: transform 0.3s ease;
+        }
+        .subject[open] > .subject-title::before {
+            transform: rotate(90deg);
+        }
+
+        /* Container for the chapters */
+        .chapter-container {
+            padding: 10px 20px 20px 20px;
+        }
+
+        /* Styling the Chapter Level */
+        .chapter {
+            margin-top: 10px;
+            background-color: #373c42;
+            border-radius: 6px;
+        }
+
+        .chapter-title {
+            padding: 15px;
+            font-size: 1.1em;
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            align-items: center;
+            border-radius: 6px;
+        }
+
+        .chapter-title:hover {
+            background-color: #4a5056;
+        }
+
+        /* Hide default detail arrows */
+        details > summary::-webkit-details-marker {
+            display: none;
+        }
+
+        /* Checkbox styling */
+        input[type="checkbox"] {
+            width: 20px;
+            height: 20px;
+            margin-right: 15px;
+            cursor: pointer;
+        }
+
+        /* Strike-through effect when chapter is done */
+        .chapter-name {
+            transition: color 0.3s;
+        }
+        input[type="checkbox"]:checked + .chapter-name {
+            text-decoration: line-through;
+            color: #888;
+        }
+
+        /* Styling the Content Level */
+        .chapter-content {
+            padding: 15px 15px 15px 50px; /* Indented to align with text */
+            color: #d1d5db;
+            font-size: 0.95em;
+            line-height: 1.5;
+            border-top: 1px solid #4a5056;
+            background-color: #2b3035;
+            border-bottom-left-radius: 6px;
+            border-bottom-right-radius: 6px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Semester 2 Syllabus</h1>
+
+    <details class="subject">
+        <summary class="subject-title">Anatomy and Physiology-II</summary>
+        <div class="chapter-container">
+            
+            <details class="chapter">
+                <summary class="chapter-title">
+                    <input type="checkbox" id="ap-ch1" class="tracker-checkbox">
+                    <span class="chapter-name">Unit 1:<br>Body Fluid and Blood <br>Lymphatic system  </span>
+                </summary>
+                <div class="chapter-content">
+                    <p><strong>Content for Unit 1:<br></strong># Body fluids and blood <br>
+                        Body fluids, composition and functions of blood, hemopoeisis, formation of
+                        hemoglobin, anemia, mechanisms of coagulation, blood grouping, Rh factors,
+                        transfusion, its significance and disorders of blood, Reticulo endothelial system.<br>
+                        # Lymphatic system <br>
+                        Lymphatic organs and tissues, lymphatic vessels, lymph circulation and functions
+                        of lymphatic system
+                </div>
+            </details>
+
+            <details class="chapter">
+                <summary class="chapter-title">
+                    <input type="checkbox" id="ap-ch2" class="tracker-checkbox">
+                    <span class="chapter-name">Unit 2:<br></span>Cardiovascular System 
+                </summary>
+                <div class="chapter-content">
+                    <p><strong>Content for Unit 2:<br></strong># Cardiovascular system <br>
+                        Heart – anatomy of heart, blood circulation, blood vessels, structure and functions
+                        of artery, vein and capillaries, elements of conduction system of heart and heart
+                        beat, its regulation by autonomic nervous system, cardiac output, cardiac cycle.
+                        Regulation of blood pressure, pulse, electrocardiogram and disorders of heart.
+                </div>
+            </details>
+
+            <details class="chapter">
+                <summary class="chapter-title">
+                    <input type="checkbox" id="ap-ch3" class="tracker-checkbox">
+                    <span class="chapter-name">Chapter 3: Digestive system Respiratory System </span>
+                </summary>
+                <div class="chapter-content">
+                    <p><strong>Content for Chapter 3:<br></strong>Digestive system<br>
+                        Anatomy of GI Tract with special reference to anatomy and functions of stomach,
+                        ( Acid production in the stomach, regulation of acid production through
+                        parasympathetic nervous system, pepsin role in protein digestion) small intestine
+                        and large intestine, anatomy and functions of salivary glands, pancreas and liver,
+                        movements of GIT, digestion and absorption of nutrients and disorders of GIT.<br>
+                         Respiratory system<br>
+                        Anatomy of respiratory system with special reference to anatomy of lungs,
+                        mechanism of respiration, regulation of respiration</p>
+                    </div>
+                </details>
+                <details class="chapter">
+                    <summary class="chapter-title">
+                        <input type="checkbox" id="ap-ch4" class="tracker-checkbox">
+                        <span class="chapter-name">Chapter 4: Respiratory system Urinary system </span>
+                    </summary>
+                    <div class="chapter-content">
+                        <p><strong>Content for Chapter 4:</strong> <br>Respiratory system <br>
+                            Lung Volumes and capacities transport of respiratory gases, artificial respiration,
+                            and resuscitation methods.<br>
+                             Urinary system<br>
+                            Anatomy of urinary tract with special reference to anatomy of kidney and
+                            nephrons, functions of kidney and urinary tract, physiology of urine formation,
+                            micturition reflex and role of kidneys in acid base balance, role of RAS in kidney
+                            and disorders of kidney.</p>
+                    </div>
+                </details>
+                <details class="chapter">
+                    <summary class="chapter-title">
+                        <input type="checkbox" id="ap-ch5" class="tracker-checkbox">
+                        <span class="chapter-name">Unit 5:<br></span>Reproductive System  Genetics 
+                    </summary>
+                    <div class="chapter-content">
+                        <p><strong>Content for Unit 5:<br></strong>Reproductive system<br>
+                            Anatomy of male and female reproductive system, Functions of male and female
+                            reproductive system, sex hormones, physiology of menstruation, fertilization,
+                            spermatogenesis, oogenesis, pregnancy and parturition<br>
+                             Introduction to genetics <br>
+                            Chromosomes, genes and DNA, protein synthesis, genetic pattern of inheritance
+                    </div>
+                </details>
+    
+                
+
+        </div>
+    </details>
+
+    <details class="subject">
+        <summary class="subject-title">Pharmaceutics-I</summary>
+        <div class="chapter-container">
+            
+            <details class="chapter">
+                <summary class="chapter-title">
+                    <input type="checkbox" id="pharma-ch1" class="tracker-checkbox">
+                    <span class="chapter-name">Chapter 1: Historical Background and Development</span>
+                </summary>
+                <div class="chapter-content">
+                    <p>Add historical milestones in pharmacy here.</p>
+                </div>
+            </details>
+
+            <details class="chapter">
+                <summary class="chapter-title">
+                    <input type="checkbox" id="pharma-ch2" class="tracker-checkbox">
+                    <span class="chapter-name">Chapter 2: Dosage Forms</span>
+                </summary>
+                <div class="chapter-content">
+                    <p>Add classifications and definitions of different dosage forms.</p>
+                </div>
+            </details>
+
+        </div>
+    </details>
+
+    <details class="subject">
+        <summary class="subject-title">Environmental Sciences</summary>
+        <div class="chapter-container">
+            
+            <details class="chapter">
+                <summary class="chapter-title">
+                    <input type="checkbox" id="env-ch1" class="tracker-checkbox">
+                    <span class="chapter-name">Chapter 1: The Multidisciplinary Nature of Environment</span>
+                </summary>
+                <div class="chapter-content">
+                    <p>Notes on environmental studies scope and importance.</p>
+                </div>
+            </details>
+
+        </div>
+    </details>
+
+    <script>
+        // 1. Target all the checkboxes
+        const checkboxes = document.querySelectorAll('.tracker-checkbox');
+
+        // 2. Prevent the chapter from expanding/collapsing when clicking ONLY the checkbox
+        checkboxes.forEach(box => {
+            box.addEventListener('click', function(event) {
+                // This stops the click from "bubbling up" to the <summary> tag
+                event.stopPropagation(); 
+            });
+        });
+
+        // 3. Load saved state from LocalStorage
+        document.addEventListener('DOMContentLoaded', () => {
+            checkboxes.forEach(checkbox => {
+                const savedState = localStorage.getItem(checkbox.id);
+                if (savedState === 'true') {
+                    checkbox.checked = true;
+                }
+            });
+        });
+
+        // 4. Save state to LocalStorage when changed
+        checkboxes.forEach(checkbox => {
+            checkbox.addEventListener('change', function() {
+                localStorage.setItem(this.id, this.checked);
+            });
+        });
+    </script>
+
+</body>
+</html>

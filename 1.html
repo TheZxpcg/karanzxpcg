@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semester 1 Syllabus Tracker</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #1e2022; /* Dark background matching the image */
+            color: #ffffff;
+            padding: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 30px;
+        }
+
+        .subject-card {
+            background-color: #2b3035;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+        }
+
+        .subject-title {
+            background-color: #373c42;
+            padding: 15px 20px;
+            font-size: 1.2em;
+            font-weight: bold;
+            margin: 0;
+            border-bottom: 1px solid #4a5056;
+        }
+
+        .chapter-list {
+            list-style-type: none;
+            padding: 15px 20px;
+            margin: 0;
+        }
+
+        .chapter-list li {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            font-size: 1.1em;
+            color: #d1d5db;
+        }
+
+        .chapter-list li:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Styling the checkbox */
+        input[type="checkbox"] {
+            width: 18px;
+            height: 18px;
+            margin-right: 15px;
+            cursor: pointer;
+        }
+
+        label {
+            cursor: pointer;
+        }
+
+        /* Optional: Strike through text when checked */
+        input[type="checkbox"]:checked + label {
+            text-decoration: line-through;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Semester 1 syllabus</h1>
+
+    <div class="subject-card">
+        <h2 class="subject-title">Anatomy and Physiology-I</h2>
+        <ul class="chapter-list">
+            <li>
+                <input type="checkbox" id="ap-ch1">
+                <label for="ap-ch1">Chapter 1:<br> Introduction to human body
+                    Definition and scope of anatomy and physiology, levels of structural
+                    organization and body systems, basic life processes, homeostasis, basic
+                    anatomical terminology.<br>
+                    Cellular level of organization
+                    Structure and functions of cell, transport across cell membrane, cell
+                    division, cell junctions. General principles of cell communication,
+                    intracellular signaling pathway activation by extracellular signal
+                    molecule, Forms of intracellular signaling: a) Contact-dependent b)
+                    Paracrine c) Synaptic d) Endocrine <br>
+                    <b>Tissue level of organization</b>
+                    Classification of tissues, structure, location and functions of epithelial,
+                    muscular and nervous and connective tissues.
+                    
+                </label>    
+            
+            
+            <li>
+                <input type="checkbox" id="ap-ch2">
+                <label for="ap-ch2">Chapter 2:<br>Integumentary system
+                    Structure and functions of skin<br>
+                     Skeletal system<br>
+                    Divisions of skeletal system, types of bone, salient features and functions
+                    of bones of axial and appendicular skeletal system<br>
+                    Organization of skeletal muscle, physiology of muscle contraction,
+                    neuromuscular junction<br>
+                    
+                     Joints<br>
+                    Structural and functional classification, types of joints movements and its
+                    articulation </label>
+            </li>
+            <li>
+                <input type="checkbox" id="ap-ch3">
+                <label for="ap-ch3">Chapter 3: <br>Nervous system<br>
+                    Organization of nervous system, neuron, neuroglia, classification and
+                    properties of nerve fibre, electrophysiology, action potential, nerve
+                    impulse, receptors, synapse, neurotransmitters.
+                    Central nervous system: Meninges, ventricles of brain and cerebrospinal
+                    fluid.structure and functions of brain (cerebrum, brain stem, cerebellum),
+                    spinal cord (gross structure, functions of afferent and efferent nerve tracts,
+                    reflex activity) </label>
+            </li>
+            <li>
+                <input type="checkbox" id="ap-ch4">
+                <label for="ap-ch4">Chapter 4:<br> Peripheral nervous system:<br>
+                    Classification of peripheral nervous system: Structure and functions of
+                    sympathetic and parasympathetic nervous system.
+                    Origin and functions of spinal and cranial nerves.
+                     Special senses
+                    Structure and functions of eye, ear, nose and tongue and their disorders.</label>
+            </li>
+            <li>
+                <input type="checkbox" id="ap-ch5">
+                <label for="ap-ch5">Chapter 5:<br> Endocrine system <br>
+                    Classification of hormones, mechanism of hormone action, structure and
+                    functions of pituitary gland, thyroid gland, parathyroid gland, adrenal
+                    gland, pancreas, pineal gland, thymus and their disorders. </label>
+            </li>
+        </ul>
+    </div>
+
+    <div class="subject-card">
+        <h2 class="subject-title">Pharmaceutics-I</h2>
+        <ul class="chapter-list">
+            <li>
+                <input type="checkbox" id="pharma-ch1">
+                <label for="pharma-ch1">Chapter 1: Historical Background and Development...</label>
+            </li>
+            <li>
+                <input type="checkbox" id="pharma-ch2">
+                <label for="pharma-ch2">Chapter 2: Dosage Forms</label>
+            </li>
+            <li>
+                <input type="checkbox" id="pharma-ch3">
+                <label for="pharma-ch3">Chapter 3: Prescription</label>
+            </li>
+        </ul>
+    </div>
+
+    <div class="subject-card">
+        <h2 class="subject-title">Environmental Sciences</h2>
+        <ul class="chapter-list">
+            <li>
+                <input type="checkbox" id="env-ch1">
+                <label for="env-ch1">Chapter 1: The Multidisciplinary Nature of Environme...</label>
+            </li>
+            <li>
+                <input type="checkbox" id="env-ch2">
+                <label for="env-ch2">Chapter 2: Natural Resources</label>
+            </li>
+            <li>
+                <input type="checkbox" id="env-ch3">
+                <label for="env-ch3">Chapter 3: Ecosystems</label>
+            </li>
+        </ul>
+    </div>
+
+    <div class="subject-card">
+        <h2 class="subject-title">Human Anatomy and Physiology Lab</h2>
+        <ul class="chapter-list">
+            <li>
+                <input type="checkbox" id="ap-lab-general">
+                <label for="ap-lab-general">Lab Practicals Completed</label>
+            </li>
+        </ul>
+    </div>
+
+    <script>
+        // 1. Select all checkboxes on the page
+        const checkboxes = document.querySelectorAll('input[type="checkbox"]');
+
+        // 2. When the page loads, check LocalStorage to see if any boxes were saved as checked
+        document.addEventListener('DOMContentLoaded', () => {
+            checkboxes.forEach(checkbox => {
+                // Get the saved state from storage using the checkbox's ID
+                const savedState = localStorage.getItem(checkbox.id);
+                
+                // If it was saved as 'true', check the box
+                if (savedState === 'true') {
+                    checkbox.checked = true;
+                }
+            });
+        });
+
+        // 3. Listen for clicks on the checkboxes to save their new state
+        checkboxes.forEach(checkbox => {
+            checkbox.addEventListener('change', function() {
+                // Save the ID and the current state (true/false) to LocalStorage
+                localStorage.setItem(this.id, this.checked);
+            });
+        });
+    </script>
+
+</body>
+</html>

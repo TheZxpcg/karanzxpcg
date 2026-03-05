@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pharmacy Syllabus</title>
+<style>
+    /* 1. General Page Styling for a clean background */
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background-color: #f4f7f6; /* Soft gray background */
+        margin: 0;
+        padding: 40px 20px;
+        display: flex;
+        justify-content: center;
+    }
+
+    /* 2. A container to hold everything neatly in the center */
+    .menu-container {
+        background-color: white;
+        padding: 30px 40px;
+        border-radius: 12px;
+        box-shadow: 0 8px 16px rgba(0,0,0,0.1); /* Soft shadow */
+        width: 100%;
+        max-width: 400px;
+        text-align: center;
+    }
+
+    /* 3. Styling the Heading */
+    h1 {
+        color: #2c3e50; /* Darker, modern text color */
+        margin-top: 0;
+        margin-bottom: 30px;
+        border-bottom: 4px solid #27ae60; /* A modern green accent line */
+        display: inline-block;
+        padding-bottom: 10px;
+        font-size: 28px;
+    }
+
+    /* 4. A flex container to easily stack the buttons */
+    .button-list {
+        display: flex;
+        flex-direction: column;
+        gap: 15px; /* This creates the space between buttons */
+    }
+
+    /* 5. The Core Button Magic! */
+    .semester-btn {
+        display: block;
+        background-color: #3498db; /* A nice, clickable blue */
+        color: white;
+        text-decoration: none; /* Removes the ugly default hyperlink underline */
+        padding: 16px 20px;
+        font-size: 18px;
+        font-weight: bold;
+        border-radius: 8px; /* Rounded corners */
+        transition: all 0.3s ease; /* Makes hover effects smooth */
+        box-shadow: 0 4px 6px rgba(52, 152, 219, 0.2);
+    }
+
+    /* 6. What happens when the user hovers their mouse over the button */
+    .semester-btn:hover {
+        background-color: #2980b9; /* Darker blue on hover */
+        transform: translateY(-2px); /* Makes the button "lift" slightly */
+        box-shadow: 0 6px 12px rgba(52, 152, 219, 0.3);
+    }
+    
+    /* Optional: What happens when they actually click it */
+    .semester-btn:active {
+        transform: translateY(0); /* Pushes the button back down */
+    }
+</style>
+</head>
+<body>
+
+    <div class="menu-container">
+        <h1>Pharmacy Syllabus</h1>
+        
+        <div class="button-list">
+            <a href="1.html" class="semester-btn">Semester 1</a>
+            <a href="2.html" class="semester-btn">Semester 2</a>
+            <a href="3.html" class="semester-btn">Semester 3</a>
+            <a href="4.html" class="semester-btn">Semester 4</a>
+            <a href="5.html" class="semester-btn">Semester 5</a>
+            <a href="6.html" class="semester-btn">Semester 6</a>
+            <a href="7.html" class="semester-btn">Semester 7</a>
+            <a href="8.html" class="semester-btn">Semester 8</a>
+        </div>
+    </div>
+
+</body>
+</html>
